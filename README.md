@@ -45,7 +45,7 @@ npx wordpulse file.txt networking cloud data
 
 ```js
 {
-  networking: 6
+  networking: 6;
 }
 ```
 
